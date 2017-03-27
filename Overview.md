@@ -1,6 +1,6 @@
-Slack is great for communities but lacks the ability to publish those conversations so others can see it and then decided whether or not to join.
+Slack is great for communities but lacks the ability to publish those conversations so it's visible (and linkable) on the public internet.
 
-The other big issue with using Slack for communities is the free plan on Slack limits history to 10,000 messages, so search itself is hard.
+The other big issue with using Slack for communities is the free plan on Slack limits history to 10,000 messages, which prevents active communities from referring back to anything more than a couple of days earlier.
 
 This project aims to solve both problems.
 
